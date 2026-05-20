@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoColeta - Avaliação</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>EcoColeta</h1>
+
+        <h2>Avalie sua coleta</h2>
+
+        <p>Como foi sua experiência?</p>
+
+        <!-- ESTRELAS -->
+        <div class="stars">
+            <span onclick="avaliar(1)">⭐</span>
+            <span onclick="avaliar(2)">⭐</span>
+            <span onclick="avaliar(3)">⭐</span>
+            <span onclick="avaliar(4)">⭐</span>
+            <span onclick="avaliar(5)">⭐</span>
+        </div>
+
+        <p id="nota">Nota: 0</p>
+
+        <!-- NPS -->
+        <h3>De 0 a 10, quanto você recomendaria o EcoColeta?</h3>
+
+        <input type="number" id="nps" min="0" max="10">
+
+        <!-- COMENTÁRIO -->
+        <h3>Comentário</h3>
+
+        <textarea id="comentario" placeholder="Digite sua opinião"></textarea>
+
+        <br>
+
+        <button onclick="enviar()">Enviar Avaliação</button>
+
+        <!-- RESULTADO -->
+        <div class="resultado">
+            <h2>Dashboard</h2>
+
+            <p id="media">Média das estrelas: 0</p>
+
+            <p id="total">Total de avaliações: 0</p>
+
+            <p id="mediaNps">Média NPS: 0</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
